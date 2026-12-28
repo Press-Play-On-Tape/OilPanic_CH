@@ -1,0 +1,16 @@
+{
+  "id": "oilpanic",
+  "title": "OIL PANIC",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "The pipes are leaking! Catch the drops in your bucket before they start a fire, then empty it to your colleague below, not onto the customers. After the two-screen Game & Watch classic.",
+  "genre": "Arcade",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "LEFT / RIGHT", "action": "Run to the next leak or door; at a door, again to throw the oil"},
+    {"control": "B", "action": "The same as RIGHT; the high scores on the title"},
+    {"control": "UP / DOWN", "action": "Sound on or off on the title; choose a letter for your name"},
+    {"control": "A", "action": "Start, skip how to play, go on"},
+    {"control": "START / SELECT", "action": "Pause (hold START 3 s: back to the game menu)"}
+  ]
+}

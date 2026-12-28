@@ -1,0 +1,20 @@
+GIMP Palette
+Name: Oil Panic
+Columns: 4
+#
+  0   0   0	00 black
+255 255 255	01 white
+255 238 187	02 cream
+204 153  85	03 tan
+255 187 136	04 skin
+238  34  34	05 red
+119  51  17	06 brown
+255 136  17	07 orange
+255 221  51	08 yellow
+ 34 153  68	09 green
+136 204 255	10 sky
+ 34  85 204	11 blue
+204 204 221	12 light grey
+136 136 153	13 grey
+ 68  68  85	14 dark grey
+255   0 255	15 clear

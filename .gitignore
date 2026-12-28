@@ -1,0 +1,5 @@
+build/
+scripts/host_test/work/
+scripts/host_test/shots/
+__pycache__/
+.DS_Store
